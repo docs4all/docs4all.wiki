@@ -27,3 +27,7 @@
 ## title
 
 ![image](https://github.com/docs4all/docs4all/assets/3322836/b6ce6416-9104-448a-ba6f-20f4e2092fc9)
+
+## github.io page config
+
+![image](https://github.com/docs4all/docs4all/assets/3322836/a3f0a8c6-b161-4790-a8cc-998f64c1f7df)
